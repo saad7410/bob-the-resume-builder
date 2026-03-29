@@ -12,8 +12,9 @@ license = { text = "MIT" }
 authors = [{ name = "Saad Khan", email = "saadkhan7410@gmail.com" }]
 dependencies = [
   "pymupdf4llm",
-  "openai",
   "python-dotenv",
+  "google-genai",
+
 ]
 
 [project.optional-dependencies]

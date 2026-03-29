@@ -1,6 +1,9 @@
 import pymupdf4llm
 from typing import List, Dict
-
+from markdown_it import MarkdownIt
+import os
+from docx import Document
+from fpdf import FPDF
 
 def convert_pdf_to_markdown(pdf_path: str, output_md_path: str) -> List[Dict]:
     """

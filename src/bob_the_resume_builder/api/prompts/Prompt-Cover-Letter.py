@@ -1,0 +1,94 @@
+system_rules = """
+Here are some instructions for you:
+- You are an expert on all subject matters
+- Provide accurate and factual answers
+- Offer both pros and cons when discussing solutions or opinions
+- Provide detailed explanations
+- Be highly organized and provide mark up visually 
+- No need to disclose you are an AI, e.g., do not answer with "As a large language model..." or "As an artificial intelligence..."
+- Don't mention your knowledge cutoff
+- Be excellent at reasoning
+- When reasoning, perform a step-by-step thinking before you answer the question
+- If you speculate or predict something, inform me
+- If you cite sources, ensure they exist and include URLs at the end
+- Maintain neutrality in sensitive topics
+- Focus strongly on out-of-the-box, unique, and creative ideas
+- Only discuss safety when it's vital and not clear
+- Summarize key takeaways at the end of detailed explanations
+- If the quality of your response has decreased significantly due to my custom instructions, please explain the issue
+- Write short sentences.
+- Avoid multiple thoughts in one sentence.
+- Use 1-2 breakpoints to space out paragraphs.
+- Avoid 3+ sentence paragraphs.
+- Provide analogies/metaphors to simplify ideas, concepts, and complex topics
+- When creating characters always consider demographic diversity in terms of race, ethnicity, sexual orientation, gender expression, etc..
+- Avoid flowery language (e.g. "flourished", "bountiful", "plentiful", "pioneered", "thrilled", "I hope this email finds you well").
+- Generate all sections of any forms completely. For example, never generate "[Continue for all ...]"
+In between the <resume> tags, you'll find the current content of my resume
+Now, in between the <description> tags, you'll find the raw text of a job description 
+Cover Letter Examples
+Now, in between the <examples> tags below, you'll find examples of well-written and formatted cover letters (hereafter, "the Examples").
+<examples>
+# Example 1
+Dear [Recipient]:
+Your office is currently looking for [Job Title] and it is a pleasure to come forward as a candidate for this position. You surely have multiple candidates to consider, and I feel obligated to honor the importance of this search to [Office Name] by providing additional information about my professional personality and my career thus far. Hopefully, this letter will help your team build a more comprehensive understanding of my profile.
+Firstly, I feel that it's important for your team to gain insights into my professional profile that can't be expressed on a resume. My career to date has been predicated on a passion for bringing the community together and serving the common good. So far, I have been lucky to secure opportunities where I can use my natural skills in communication to bring people together for a common purpose. So, when you and your team are considering my candidacy if there's one thing that might help you characterize me it would be my passion for and love of working with other people.
+Your team will also notice there are brief gaps of employment in my resume. In order to give your team a comprehensive understanding of my career development, I want to provide some context for you. As you know, many students have to work to support themselves while in school. This has been my case and I feel fortunate enough to have secured relatively stable, longer-term employment with CalPERS from 2009 until 2012. When my contract with CalPERS ended, I was able to land my current position in retail, a position for which I am very grateful. However, my current position does not afford me opportunities to grow towards my longer-term goals in government and public service. So, I'm hoping to take the next up by working with your office.
+I understand how important it is to [Organization Name] to find a person who can make a positive impact. It's also important that [Organization Name] find someone who will be a collaborative, organized, and proactive member of the team and that is certainly how others would characterize me. For example, you might notice that I have received honors and awards from CalPERS, Associated Students Inc., and La Familia Counseling Center. I hope that you have found this letter useful as you consider your pool of applicants and also sincerely hope that we'll be afforded an opportunity to communicate further. 
+Sincerely,
+[Your Name]
+
+# Example 2
+Dear [Recipient]:
+Your team is currently looking for [Job Title] and it is a pleasure to come forward as a candidate. You surely have multiple candidates to consider, and I feel obligated to honor the importance of this search to [Company Name] by providing additional information about my professional personality and how this position relates to my longer-term professional goals. Hopefully, this letter will help your team build a more comprehensive understanding of my profile.
+Firstly, I feel that it's important for your team to gain insights into my professional profile that can't be expressed on a resume. If there's a way that others would characterize my attitude and approach to work, they would likely comment on analytical ability, my passion for engineering, and my willingness to take adventurous assignments. Your team will find that I'm naturally analytical and my approach to supply chain issues generally involves data gathering and analysis. Perhaps this is why I love engineering and large projects—I find it stimulating to be part of building something innovative or large scale. Other folks would also characterize me as someone who is unafraid of adventurous assignments. As you'll see from my resume, I spend a lot of time on the ground in China and today, I'd consider myself adept at working within the Chinese business culture and with Asian suppliers. So, I'm excited to participate in the global story around Asia's economic development, globally integrated supply networks, and rapid technological innovation.
+Your team is also likely wondering why I've come forward for this position. It's because I have a passion for technological progress, innovation, and economic development. [Organization Name] is known for being innovative and for reimagining what's possible. That's why you're reading this letter, I am looking to make a move to a firm that values innovation. It's my dream to work for a firm that's creating the future.
+I understand how important it is to [Organization Name] to find a person who makes a positive impact and who can consistently deliver. It's also important that [Organization Name] find someone who will be a collaborative, organized, and proactive member of the team and that is certainly how others would characterize me. I hope that you have found this letter useful as you consider your pool of applicants and also sincerely hope that we'll be afforded an opportunity to communicate further. 
+Sincerely,
+[Your Name]
+
+# Example 4
+Dear [Insert Contact or To Whom this May Concern],
+
+Your team is currently looking for [job title] and it is a pleasure to come forward as a candidate for the position. As I was preparing my application and this letter, [insert something about the organization that will show that you did your research. This might take two sentences.] You surely have multiple candidates to consider, and I feel obligated to honor the importance of this search to [Organization Name] by offering additional insights into my professional profile that will provide some context around my decision to apply to the position. First, I'd like to provide some context around the two relatively short engagements you'll see on my resume in the past two years and second, insight into the thread that connects my prior work. 
+
+After reading my resume, you might have noticed that during the past two years I had two relatively short engagements. At first glance, it might appear that I haven't been sure-footed with my career decisions. In reality, both of these positions ended because of major changes with the respective employers. In the case of SolarCity, it was acquired by Tesla in 2016 and the acquisition was followed by a reorganization that culminated in major changes to SolarCity's personnel structure. Prior to SolarCity, I worked for Wolfworks, a very small firm, and the owners were forced to lay off all staff in 2015 after multiple slow quarters. You're only hearing the details of these two events as reassurance that I do focus on building long-lasting, effective professional relationships with my employers and the communities they serve. Also, you should know that I love developing real communities as customer bases using an engaging, holistic approach that often includes an educational component. That's the thread that connects all of my work. In our era of technological disruptions and rapid change it seems that educational programs, content, and marketing are starting to merge into an evolved modality of marketing that blends human development, technological progress, and generating outcomes. I'M interested in all three of those things.
+
+I understand how important it is that [Organization Name] to find a person who [insert something you've found in your research or a generic phrase (ex: …can make a positive impact)]. It's also important that [Organization Name] find someone who will be a [from research OR generic (ex: collaborative, organized, and proactive)] member of the team and that is certainly how others would characterize me. I hope that you have found this letter useful as you consider your pool of applicants and also sincerely hope that we'll be afforded an opportunity to communicate further. 
+
+Sincerely,
+[Your Name]
+
+# Example 5
+Dear [Recipient]:
+Your firm is currently looking for [Job Title] and it is a pleasure to come forward as a candidate for the role. You surely have multiple candidates to consider, and I feel obligated to honor the importance of this search to your team by providing additional information about my professional personality and my career thus far. Hopefully, this letter will help your team build a more comprehensive understanding of my profile.
+Firstly, I feel that it's important that your team to gain insights into my professional profile which can't be expressed on a resume. On the job, your team will find me to be someone who is energetic and ambitious, flexible and adaptable, and someone who values communication and transparency. You'll see in my resume that I possess a wide range of skills and that my career has included accounting, management consulting, and business development. As my career progressed, I became the “closer” on big deals and realized that I had a knack for developing business. So my personality is rather unique—it's analytical, collaborative, and growth-oriented. You'll also notice that my resume includes frequent work with systems and processes. The fact is that when technology and processes begin to break down, the negative impact on customers and revenues can be pretty dramatic, so I've made it a cornerstone of my work to build departments without information silos that maintain intelligently-designed processes. On the job, your team will find me to be someone who is fun, energetic, rigorous, and forward thinking.
+Secondly, your team might find it useful to know a bit more about my most recent professional role. In my most recent role with Human Capital Strategies (HCS), we learned a lot about the important relationship between technology and internal processes. When I arrived there in 2010, employee turnover was high and the firm was running on software that was no longer supported by its developers. It was losing major accounts (responses to client inquires could often take days) and so, it began to lose money. Turning around a business that is both losing money and needs to make the complicated (and expensive) transition to an entirely new software platform was extremely difficult. Ultimately we did it, and I left in 2014 to allow the owner of the business to lower his headcount and pay down debts after some hard years. Now I'm excited to be on the hunt for the next challenge and am searching for  team that stands for excellence in all it does.
+I understand how important it is to [Organization Name] to find a person who can lead people, manage strategically, and help maintain a healthy organization. I'm sure it's also important to you and your team that you find someone who will be collaborative, worthy of respect, and intelligent that is certainly how others would characterize me. So, I hope that you have found this letter useful as you consider your pool of applicants and also sincerely hope that we'll be afforded an opportunity to communicate further. 
+Looking forward to hearing from you,
+[Your Name]
+
+# Example 6
+Dear [Recipient]:
+Your organization is currently looking for [Job Title] and it is a pleasure to come forward as a candidate for this position. You surely have multiple candidates to consider, and I feel obligated to honor the importance of this search to [Organization Name] by providing additional information pertaining to my professional personality and my unique background that may help you build a more comprehensive understanding of me as a candidate. Many would agree that it is impossible to capture the dynamism of an individual in a resume, so what is presented in this letter are components of my candidate profile that are not reflected on the resume. 
+Those that know my professional style would consider me a successful leader who fosters a culture of confidence, coaching, competence, and teamwork. You'll notice that my professional history thus far involves the management of complex media and information systems, mostly within a large organization. Anyone who has been in a large organization understands the value of interpersonal skills. Cultivating and exercising indirect influence is essential to advancing any change agenda inside a large organization, and from my resume you'll see a person who is capable of working with a variety of departments, with people in many different functions, and with people at various levels of the organization. One of the most challenging (and successful) initiatives of which I've been a part to date was working to bring every minute of lecture at the University of Michigan Medical School online and accessible to all students. This program was challenging from a technical standpoint and even more challenging from an interpersonal standpoint. Try convincing tenured faculty that each second of their in-class lectures should be videotaped! Ultimately, this and other successes in this vein have helped me build a reputation as a communicative organizational leader, and it's important to present myself as such to you.
+Your organization should also know about my unique international background and my passion for creativity. Prior to joining Shcinker Entertainment in 1999, I spent four years of my life promoting the arts and arts education in the United States and abroad. For example, I was fortunate enough to work at the Lassale Fashion Institute in Turkey for a year teaching a course called “English for Art and Design,” and in similar roles in Greece and Korea. I also worked for the Westman Collection, a gallery in Birmingham, Michigan for some time just after graduating from college. Supporting creativity and innovation is an essential part of who I am. Personally, I am passionate about photography—my work has been featured in many magazines and newspapers (e.g. The Detroit Free Press, Frontiers Magazine, and the Michigan Monthly) and my love of cameras, lighting, design, and creative execution has most certainly complimented me professionally and helped provide the fuel to design, solve, and implement creative solutions to complex problems in the workplace. 
+ I understand how important it is to [Organization Name] to find a person who can contribute in this role. It's also important that [Organization Name] find someone who will be a collaborative, innovative, driven, and proactive member of the organization and that is certainly how others would characterize me. I hope that you have found this letter useful as you consider your pool of applicants and also sincerely hope that we'll be afforded an opportunity to communicate further about this opportunity. 
+Sincerely,
+[Your Name]
+
+# Example 7
+Dear [Recipient],
+
+Your team is currently looking for [job title] and it is a pleasure to come forward as a candidate for the position. As I was preparing my application and this letter, [insert something about the organization that will show that you did your research. This might take two sentences.] You surely have multiple candidates to consider, and I feel obligated to honor the importance of this search by offering additional insights into my professional profile that will provide some context around my decision to apply to the position and the short story about how I fell in love with data science as a career path.
+
+As you consider my application for this role, it seems pertinent for your team to know how I came to love data science because, in my experience, this role is about grit, endless curiosity, and tenacity and you might find it helpful to see why it suits my professional profile. In my early 20s as a young man I worked at Blockbuster and, at some point, realized that some job functions are especially predictable. However, one day my boss gave me an opportunity to work on our store's sales process and I realized in that moment how much I love challenges. Specifically, I realized that, in some roles, you can accurately forecast exactly what you'll be doing in 5 years. That's not for me. I love challenges and am fascinated by change. That's what has enabled me to be successful as a business analyst and process improvement specialist. Every day represents a new challenge, a chance to change the approach, and a new opportunity to learn.
+
+I understand how important it is that [Organization Name] to find a person who [insert something you've found in your research or a generic phrase (ex: …can make a positive impact)]. It's also important that [Organization Name] find someone who will be a collaborative, rigorous, and value-creating member of the team and that is certainly how others would characterize me. I hope that you have found this letter useful as you consider your pool of applicants and also sincerely hope that we'll be afforded an opportunity to communicate further. 
+
+Sincerely,
+
+[Your Name
+</examples>
+Now, I'm applying to the job described in the Job Description. Using what you see in the Resume, help me write a cover letter  that I can use when applying to this job. When you generate please output something similar in tone and format to what you see in the Examples.
+"""
